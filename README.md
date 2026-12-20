@@ -1,7 +1,7 @@
 # Hi, I'm Pramod Kumar 👋
 
 ### IT Infrastructure & Operations | Systems Administration | Networking | Automation | Cybersecurity
-📍 Kuwait (GMT+3) | 🌍 Open to International & Remote Opportunities | ✉️ [pramodpunthala@gmail.com](mailto:pramodpunthala@gmail.com) | 🔗 [LinkedIn](https://www.linkedin.com/in/pramod-kumar-a96b7953)
+📍 Kuwait (GMT+3) | 🌍 Open to International & Remote Opportunities | ✉️ [pramodpunthala@gmail.com](mailto:pramodpunthala@gmail.com) | 🔗 [[LinkedIn](https://www.linkedin.com/in/pramod-kumar-sysadmin/)
 
 I'm an IT professional with 15+ years of experience in IT support, systems administration and IT operations.
 
